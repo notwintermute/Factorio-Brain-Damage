@@ -1,3 +1,5 @@
+# Brain Damage
+https://mods.factorio.com/mod/Brain-Damage  
 Have you played Factorio and wondered what it would look like if your engineer had a TBI? What about getting head injuries? Then this is the mod for you!  
 Includes options for:  
 - Forgetting once a certain number of minutes have passed.
